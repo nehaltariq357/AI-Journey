@@ -1,0 +1,25 @@
+1- select specific column
+2- filter rows --> based on condition
+3- combine multiples condition
+
+solutions:
+1- square brackets --> access any column
+2- boolean condition --> rows filter
+
+selecting column --> from any dataframe select specific column for data analysis
+it retuns:
+1- series--> single column data
+2- dataframe --> multiple column of data
+
+filtering rows--> extract a specific rows whose match condition
+boolean indexing
+access column:
+column = df["column name"] ---> single column
+column = df["column name","column2"] ---> multiple column
+
+filtering rows
+based on a single condition
+filter_rows = df[df["salary"]> 50000]
+
+based on a multiples condition
+filter_rows = df[(df["salary"]> 50000) & (df["column2"]<80000)]

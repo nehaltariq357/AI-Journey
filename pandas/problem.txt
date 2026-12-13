@@ -1,0 +1,14 @@
+
+1- columns, rows?
+2- what type of data ? in columns
+3- missing data in which columns ?
+
+solution = by summerizing your data ---> info() method 
+
+it display:
+
+1- numbers of rows and colums
+2- colums name
+3- data type: int,float,object
+4- non null counts
+5- memory usage of the dataframe
