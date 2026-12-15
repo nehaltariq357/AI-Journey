@@ -1,0 +1,43 @@
+interpolation
+it is technique which help filling the estimated values in missing values 
+estimated values ?
+
+example:
+a list
+
+10 
+20
+NaN
+40
+50
+
+here estimated value should be 30
+so:
+
+10
+20
+30
+40
+50
+
+why use interpolation:
+
+1- preserve data intrigity (replace missing value with rbitry numbers means interpolation predicts realistic numbers)
+
+2- smooth trends(any data , continunity matters? use interpolation)
+shop sale is:
+1000
+2000
+3000
+4000
+NaN
+6000
+
+interpolation calculte astimated value and fills NaN 
+so:
+1000
+2000
+3000
+4000
+5000
+6000

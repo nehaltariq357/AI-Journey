@@ -1,0 +1,11 @@
+
+missing data represent:
+1- NaN(Not a number)
+2- None(for object data types)
+
+how to identify missing data
+isnull()
+it is method
+it return boolean data(T/F)
+True - NaN is missing
+False - Value is present

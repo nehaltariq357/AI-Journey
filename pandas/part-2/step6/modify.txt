@@ -1,0 +1,4 @@
+step 6 
+learn how to modify data
+(add cloumn, update specidif value, remove unnessory cloumn)
+
