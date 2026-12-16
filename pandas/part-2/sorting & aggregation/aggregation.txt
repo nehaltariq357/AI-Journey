@@ -1,0 +1,3 @@
+
+aggregation
+it involves summery statistic (calculate sum, find mean, count any value in entire dataframe)

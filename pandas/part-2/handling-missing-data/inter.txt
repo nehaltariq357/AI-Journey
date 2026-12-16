@@ -41,3 +41,7 @@ so:
 4000
 5000
 6000
+
+3- avoid data loss(filling rows instead of default values, we can use estimated values)
+interpolate() method , it return a estimated value on the basis of other data point whose its surrounded (numerical columns).
+we use it to fill missing values in any columns or rows

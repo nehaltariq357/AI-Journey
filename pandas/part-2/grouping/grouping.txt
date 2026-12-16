@@ -1,0 +1,10 @@
+what is grouping in pandas
+it means split data into small small groups
+assume a box a mix fruits(apple,banana,oranges)
+we group fruits into it categories
+in small small group 
+now we count apple, banana, oranges
+
+2 things need to understand:
+1- how to group data
+2- how to apply aggregation in it

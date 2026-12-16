@@ -1,0 +1,13 @@
+common aggregation functions:
+1- sum()
+add all values in group
+2- mean()
+calculate average values
+3- count()
+return number of value of non-NaN values(means valid numbers)
+4- min()
+return minimum value in group
+5- max()
+return maximum value in group
+6- std()
+calculate standard daviation
